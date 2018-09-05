@@ -8,3 +8,5 @@ Welcome to the oracle-sql wiki!
 * [105. LPAD](https://github.com/llighter/oracle-sql/wiki/105.-LPAD)
 * [106. TO_CHAR (datetime)](https://github.com/llighter/oracle-sql/wiki/106.-TO_CHAR-(datetime))
 * [107. TO_CHAR (number)](https://github.com/llighter/oracle-sql/wiki/107.-TO_CHAR-(number))
+* [108. NVL](https://github.com/llighter/oracle-sql/wiki/108.-NVL)
+* [109. UNION](https://github.com/llighter/oracle-sql/wiki/109.-UNION)
