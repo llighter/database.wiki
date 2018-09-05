@@ -10,3 +10,4 @@ Welcome to the oracle-sql wiki!
 * [107. TO_CHAR (number)](https://github.com/llighter/oracle-sql/wiki/107.-TO_CHAR-(number))
 * [108. NVL](https://github.com/llighter/oracle-sql/wiki/108.-NVL)
 * [109. UNION](https://github.com/llighter/oracle-sql/wiki/109.-UNION)
+* [110. SQL Joins](https://github.com/llighter/oracle-sql/wiki/110.-SQL-Joins)
