@@ -6,7 +6,15 @@
 ***
 
 * SQL Functions
-  * [[]]
-  * [[]]
-  * [[]]
-  * [[]]
+  * [[101. ROWNUM]]
+  * [[102. ROW_NUMBER]]
+  * [[103. DECODE]]
+  * [[104. TRIM]]
+  * [[105. LPAD]]
+  * [[106. TO_CHAR (datetime)]]
+  * [[107. TO_CHAR (number)]]
+  * [[108. NVL]]
+  * [[109. UNION]]
+  * [[110. SQL Joins]]
+  * [[111. User Defined Functions]]
+  * [[112. CASE Expressions]]
