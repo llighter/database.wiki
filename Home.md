@@ -1,8 +1,10 @@
 Welcome to the oracle-sql wiki!
-
 * DBMS Architecture
   * [[001. DBMS Architecture]]
   * [[002. DBMS and Buffer]]
+  * [[003. DBMS and Explain Plan]]
+  * [[004. 실행계획이 SQL 구문의 성능을 결정]]
+  * [[005. 실행 계획의 중요성]]
 
 
 ***
