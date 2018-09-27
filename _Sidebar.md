@@ -1,6 +1,7 @@
 * DBMS Architecture
   * [[001. DBMS Architecture]]
   * [[002. DBMS and Buffer]]
+  * [[003. DBMS and Explain Plan]]
 
 
 ***
