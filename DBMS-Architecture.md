@@ -1,6 +1,6 @@
 > [SQL 레벨업](http://www.hanbit.co.kr/store/books/look.php?p_code=B4250257160)
 
-### 마치여
+### 마치며
 
 #### - 데이터베이스는 다양한 트레이드오프의 균형을 잡으려는 미들웨어
 
