@@ -5,6 +5,8 @@
   * [[004. 실행계획이 SQL 구문의 성능을 결정]]
   * [[005. 실행 계획의 중요성]]
 
+* DBMS Architecture
+  * [[006. SELECT Statement]]
 
 ***
 
