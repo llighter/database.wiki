@@ -9,7 +9,7 @@
 * DBMS Architecture
   * [[006. SELECT Statement]]
   * [[007. 조건 분기, 집합연산, 윈도우 함수, 갱신]]
-
+  * [[008. UNION을 사용한 쓸데없이 긴 표현]]
 ***
 
 * SQL Functions
