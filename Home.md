@@ -1,18 +1,35 @@
 Welcome to the oracle-sql wiki!
-* DBMS Architecture
+* [[DBMS Architecture]]
   * [[001. DBMS Architecture]]
   * [[002. DBMS and Buffer]]
   * [[003. DBMS and Explain Plan]]
   * [[004. 실행계획이 SQL 구문의 성능을 결정]]
   * [[005. 실행 계획의 중요성]]
 
-* SQL Basics
+* [[SQL Basics]]
   * [[006. SELECT Statement]]
   * [[007. 조건 분기, 집합연산, 윈도우 함수, 갱신]]
+
+* [[SQL의 조건 분기]]
   * [[008. UNION을 사용한 쓸데없이 긴 표현]]
+  * [[009. 집계와 조건 분기]]
+  * [[010. 그래도 UNION이 필요한 경우]]
+  * [[011. 절차 지향형과 선언형]]
+
+* [[집약과 자르기]]
+  * [[012. 집약]]
+  * [[013. 자르기]]
+
+* [[반복문]]
+  * [[014. 반복문 의존증]]
+  * [[015. 반복계의 공포]]  
+  * [[016. SQL에서는 반복을 어떻게 표현할까?]]
+  * [[017. 바이어스의 공죄]]
+
 ***
 
 * SQL Functions
+
   * [[101. ROWNUM]]
   * [[102. ROW_NUMBER]]
   * [[103. DECODE]]
