@@ -59,3 +59,4 @@
   * [[113. SIGN]]
   * [[114. ROWS BETWEEN]]
   * [[115. REGEXP_LIKE]]
+  * [[116. SUBSTR]]
