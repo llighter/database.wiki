@@ -58,3 +58,4 @@
   * [[112. CASE Expressions]]
   * [[113. SIGN]]
   * [[114. ROWS BETWEEN]]
+  * [[115. REGEXP_LIKE]]
